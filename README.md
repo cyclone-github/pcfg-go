@@ -5,12 +5,13 @@
 [![GitHub release](https://img.shields.io/github/release/cyclone-github/pcfg-go.svg)](https://github.com/cyclone-github/pcfg-go/releases)
 [![Go Reference](https://pkg.go.dev/badge/github.com/cyclone-github/pcfg-go.svg)](https://pkg.go.dev/github.com/cyclone-github/pcfg-go)
 
-# pcfg-go - The Fast PCFG
+# pcfg-go - *The Fast PCFG*
 
 - Probabilistic Context-Free Grammar (PCFG) password generator - Pure Go Edition
-  - pcfg-go is a Pure Go rewrite of the Python3 [pcfg_cracker](https://github.com/lakiw/pcfg_cracker)
-  - The goal of this Go implementation is to provide a substantial performance improvement for both trainer and guesser over the original Python3 version, while also adding features such as supporting `$HEX[]` input and multi-byte character support — which is not implemented in the [Pure C pcfg_guesser](https://github.com/lakiw/compiled-pcfg)
-  - Credits for the original python3 pcfg_cracker belong to the author [@lakiw](https://github.com/lakiw)
+  - pcfg-go is a complete Go rewrite of the original Python3 [pcfg_cracker](https://github.com/lakiw/pcfg_cracker) and is the first published port of the pcfg_cracker project
+  - As of v0.6.0, pcfg-go is the fastest pcfg trainer benchmarked
+  - The goal of this Go implementation is to provide a substantial performance improvement for both trainer and guesser over the original Python3 version, while also adding multiple features such as enhanced training, supporting `$HEX[]` input and multi-byte character support — which is not implemented in the original author's [Pure C pcfg_guesser](https://github.com/lakiw/compiled-pcfg)
+  - Credits for the original python3 pcfg_cracker belong to the author, Matt Weir [@lakiw](https://github.com/lakiw)
   - Rules trained by `pcfg_trainer` are compatible with hashcat's new PCFG `-a 4` attack mode. See the [hashcat PCFG implementation commit](https://github.com/hashcat/hashcat/commit/ce90358b2251726c99742e5761ae3dfd41dbd4b2) for details.
   
 ---
